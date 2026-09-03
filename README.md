@@ -17,8 +17,11 @@ initial pose, no alignment poses** — making inertial motion tracking robust
 in magnetically disturbed indoor environments.
 
 <p align="center">
-  <img src="docs/kinematic_chain.png" width="85%"
-       alt="Kinematic chain of segments connected by rotational joints, with body-fixed coordinate frames and IMU-to-joint-center offset vectors">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/kinematic_chain_dark.png">
+    <img src="docs/kinematic_chain.png" width="85%"
+         alt="Kinematic chain of segments connected by rotational joints, with body-fixed coordinate frames and IMU-to-joint-center offset vectors">
+  </picture>
 </p>
 
 *A kinematic chain of segments `B_i` connected by rotational joints `J_{i,j}`.
