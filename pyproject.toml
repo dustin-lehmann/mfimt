@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mfimt"
+version = "0.1.0"
+description = "Magnetometer-free inertial motion tracking of kinematic chains via consolidated kinematic constraints"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Dustin Lehmann", email = "dustin.lehmann@tu-berlin.de" },
+]
+keywords = ["IMU", "inertial motion tracking", "sensor fusion", "magnetometer-free", "kinematic chain"]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+vqf = ["vqf>=2.0"]
+examples = ["matplotlib>=3.7"]
+dev = ["pytest>=7.0", "vqf>=2.0", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = ["mfimt*"]
+
+[tool.setuptools.package-data]
+mfimt = ["data/*.npz"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
