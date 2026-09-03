@@ -16,6 +16,16 @@ gyroscope and accelerometer measurements only — **no magnetometers, no known
 initial pose, no alignment poses** — making inertial motion tracking robust
 in magnetically disturbed indoor environments.
 
+<p align="center">
+  <img src="docs/kinematic_chain.png" width="85%"
+       alt="Kinematic chain of segments connected by rotational joints, with body-fixed coordinate frames and IMU-to-joint-center offset vectors">
+</p>
+
+*A kinematic chain of segments `B_i` connected by rotational joints `J_{i,j}`.
+Each segment carries one IMU defining its body frame; the vectors `o` are the
+IMU-to-joint-center offsets that enter the chain description
+(`Joint(o1=..., o2=...)`).*
+
 **How it works:**
 
 1. **6D sensor fusion** (VQF) estimates each segment's orientation in its own
