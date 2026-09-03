@@ -4,7 +4,7 @@ Python implementation of the method described in
 
     D. Lehmann, D. Laidig, S. Bachhuber, T. Seel, I. Weygers, D.O.M. Weber,
     "Magnetometer-free Inertial Motion Tracking of Kinematic Chains",
-    IEEE Sensors Journal (2026).
+    manuscript in preparation for the IEEE Sensors Journal.
 
 The method estimates all relative orientations of a kinematic chain from
 gyroscope and accelerometer measurements only, by complementing 6D
