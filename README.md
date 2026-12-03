@@ -1,14 +1,14 @@
 # mfimt — Magnetometer-free Inertial Motion Tracking of Kinematic Chains
 
-> **Status: under development.** This library and the accompanying manuscript
-> are work in progress; the paper has **not yet been submitted**. API, method
-> details, and reported results may still change.
+> **Status:** the accompanying manuscript has been submitted to the IEEE
+> Sensors Journal. API and implementation details may still change until
+> publication.
 
 Python implementation of the method described in
 
 > D. Lehmann, D. Laidig, S. Bachhuber, T. Seel, I. Weygers, D.O.M. Weber,
 > *"Magnetometer-free Inertial Motion Tracking of Kinematic Chains"*,
-> manuscript in preparation for the IEEE Sensors Journal.
+> submitted to the IEEE Sensors Journal.
 
 The method estimates all relative orientations of a kinematic chain (robotic
 arms, exoskeletons, human limbs, connected mechanical linkages) from
@@ -258,15 +258,15 @@ Noteworthy choices (each verified by a dedicated test):
 
 ## Citation
 
-The accompanying paper is **not yet submitted**; this entry is a placeholder
-and will be updated upon publication:
+The accompanying paper is under review; this entry is a placeholder and will be
+updated upon publication:
 
 ```bibtex
 @unpublished{lehmann2026mfimt,
   author = {Lehmann, Dustin and Laidig, Daniel and Bachhuber, Simon and
             Seel, Thomas and Weygers, Ive and Weber, Daniel O. M.},
   title  = {Magnetometer-free Inertial Motion Tracking of Kinematic Chains},
-  note   = {manuscript in preparation},
+  note   = {submitted to the IEEE Sensors Journal},
   year   = {2026}
 }
 ```
